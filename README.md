@@ -1,1 +1,2 @@
-# hc
+import os
+print(os.getcwd())
